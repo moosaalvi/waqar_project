@@ -1,0 +1,536 @@
+{
+  "users": [
+    {
+      "id": "e1",
+      "name": "Sarah Johnson",
+      "email": "sarah@techwave.io",
+      "role": "entrepreneur",
+      "avatarUrl": "https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg",
+      "bio": "Serial entrepreneur with 10+ years of experience in SaaS and fintech.",
+      "startupName": "TechWave AI",
+      "pitchSummary": "AI-powered financial analytics platform helping SMBs make data-driven decisions.",
+      "fundingNeeded": "$1.5M",
+      "industry": "FinTech",
+      "location": "San Francisco, CA",
+      "foundedYear": 2021,
+      "teamSize": 12,
+      "isOnline": true,
+      "createdAt": "2023-01-15T09:24:00Z",
+      "password": "$2a$10$mVOUrjY4OWSwPT.iK0lMA.Vkk0spebcOmCCnDlDkWi4zwNekJUnOe",
+      "team": [
+        {
+          "id": "t1",
+          "name": "Sarah Johnson",
+          "role": "Founder & CEO",
+          "avatarUrl": "https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg"
+        },
+        {
+          "id": "t2",
+          "name": "Alex Johnson",
+          "role": "CTO",
+          "avatarUrl": "https://images.pexels.com/photos/2379005/pexels-photo-2379005.jpeg"
+        },
+        {
+          "id": "t3",
+          "name": "Jessica Chen",
+          "role": "Head of Product",
+          "avatarUrl": "https://images.pexels.com/photos/773371/pexels-photo-773371.jpeg"
+        }
+      ],
+      "funding": {
+        "currentRound": "$1.5M",
+        "valuation": "$8M - $12M",
+        "previousFunding": "$750K Seed (2022)",
+        "timeline": [
+          {
+            "round": "Pre-seed",
+            "status": "completed"
+          },
+          {
+            "round": "Seed",
+            "status": "completed"
+          },
+          {
+            "round": "Series A",
+            "status": "in-progress"
+          }
+        ]
+      },
+      "documents": [
+        {
+          "id": "d1",
+          "name": "Pitch Deck",
+          "type": "presentation",
+          "updatedAt": "2024-11-15T10:00:00Z"
+        },
+        {
+          "id": "d2",
+          "name": "Business Plan",
+          "type": "document",
+          "updatedAt": "2024-12-01T10:00:00Z"
+        },
+        {
+          "id": "d3",
+          "name": "Financial Projections",
+          "type": "spreadsheet",
+          "updatedAt": "2024-12-15T10:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "name": "David Chen",
+      "email": "david@greenlife.co",
+      "role": "entrepreneur",
+      "avatarUrl": "https://images.pexels.com/photos/614810/pexels-photo-614810.jpeg",
+      "bio": "Environmental scientist turned entrepreneur. Passionate about sustainable solutions.",
+      "startupName": "GreenLife Solutions",
+      "pitchSummary": "Biodegradable packaging alternatives for consumer goods and food industry.",
+      "fundingNeeded": "$2M",
+      "industry": "CleanTech",
+      "location": "Portland, OR",
+      "foundedYear": 2020,
+      "teamSize": 8,
+      "isOnline": false,
+      "createdAt": "2022-03-10T14:35:00Z",
+      "password": "$2a$10$mVOUrjY4OWSwPT.iK0lMA.Vkk0spebcOmCCnDlDkWi4zwNekJUnOe",
+      "team": [
+        {
+          "id": "t4",
+          "name": "David Chen",
+          "role": "Founder & CEO",
+          "avatarUrl": "https://images.pexels.com/photos/614810/pexels-photo-614810.jpeg"
+        },
+        {
+          "id": "t5",
+          "name": "Maria Rodriguez",
+          "role": "COO",
+          "avatarUrl": "https://images.pexels.com/photos/774095/pexels-photo-774095.jpeg"
+        }
+      ],
+      "funding": {
+        "currentRound": "$2M",
+        "valuation": "$6M - $10M",
+        "previousFunding": "$500K Seed (2021)",
+        "timeline": [
+          {
+            "round": "Pre-seed",
+            "status": "completed"
+          },
+          {
+            "round": "Seed",
+            "status": "completed"
+          },
+          {
+            "round": "Series A",
+            "status": "in-progress"
+          }
+        ]
+      },
+      "documents": [
+        {
+          "id": "d4",
+          "name": "Pitch Deck",
+          "type": "presentation",
+          "updatedAt": "2024-11-20T10:00:00Z"
+        },
+        {
+          "id": "d5",
+          "name": "Business Plan",
+          "type": "document",
+          "updatedAt": "2024-12-05T10:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "i1",
+      "name": "Michael Rodriguez",
+      "email": "michael@vcinnovate.com",
+      "role": "investor",
+      "avatarUrl": "https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg",
+      "bio": "Early-stage investor with focus on B2B SaaS and fintech.",
+      "investmentInterests": [
+        "FinTech",
+        "SaaS",
+        "AI/ML"
+      ],
+      "investmentStage": [
+        "Seed",
+        "Series A"
+      ],
+      "portfolioCompanies": [
+        "PayStream",
+        "DataSense",
+        "CloudSecure"
+      ],
+      "totalInvestments": 12,
+      "minimumInvestment": "$250K",
+      "maximumInvestment": "$1.5M",
+      "isOnline": true,
+      "createdAt": "2020-05-18T10:15:00Z",
+      "password": "$2a$10$mVOUrjY4OWSwPT.iK0lMA.Vkk0spebcOmCCnDlDkWi4zwNekJUnOe",
+      "location": "San Francisco, CA",
+      "investmentStats": {
+        "successfulExits": 4,
+        "avgROI": "3.2x",
+        "activeInvestments": 8
+      },
+      "investmentFocus": [
+        {
+          "sector": "SaaS & B2B",
+          "percentage": 75
+        },
+        {
+          "sector": "FinTech",
+          "percentage": 60
+        },
+        {
+          "sector": "HealthTech",
+          "percentage": 40
+        }
+      ]
+    },
+    {
+      "id": "e4",
+      "name": "Abdullah Tariq",
+      "email": "abdullahtariq.nns@gmail.com",
+      "password": "$2a$10$y4Qn0e7146rXFejqB3r4WeTpUOdNl/PEzp0aLOtSz11l7dEHFcnqO",
+      "role": "entrepreneur",
+      "avatarUrl": "/uploads/1768447015238-glass.webp",
+      "bio": "Mollitia excepturi i",
+      "isOnline": true,
+      "createdAt": "2026-01-14T14:45:07.972Z",
+      "location": "",
+      "language": "en",
+      "theme": "system",
+      "startupName": "Et illo non incididu",
+      "pitchSummary": "Nisi fugiat sed est ",
+      "industry": "Ducimus dignissimos"
+    },
+    {
+      "id": "i2",
+      "name": "Sarah Chen",
+      "email": "sarah@angelventures.com",
+      "role": "investor",
+      "avatarUrl": "https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg",
+      "bio": "Angel investor passionate about healthcare and education technology.",
+      "investmentInterests": [
+        "HealthTech",
+        "EdTech",
+        "CleanTech"
+      ],
+      "investmentStage": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "portfolioCompanies": [
+        "MediCare AI",
+        "EduLearn",
+        "GreenTech"
+      ],
+      "totalInvestments": 8,
+      "minimumInvestment": "$50K",
+      "maximumInvestment": "$500K",
+      "location": "New York, NY",
+      "isOnline": false,
+      "createdAt": "2021-03-12T09:20:00Z",
+      "password": "$2a$10$mVOUrjY4OWSwPT.iK0lMA.Vkk0spebcOmCCnDlDkWi4zwNekJUnOe",
+      "investmentStats": {
+        "successfulExits": 2,
+        "avgROI": "2.8x",
+        "activeInvestments": 6
+      },
+      "investmentFocus": [
+        {
+          "sector": "HealthTech",
+          "percentage": 70
+        },
+        {
+          "sector": "EdTech",
+          "percentage": 60
+        },
+        {
+          "sector": "CleanTech",
+          "percentage": 40
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "name": "David Kumar",
+      "email": "david@techfund.co",
+      "role": "investor",
+      "avatarUrl": "https://images.pexels.com/photos/614810/pexels-photo-614810.jpeg",
+      "bio": "VC partner focusing on enterprise software and AI startups.",
+      "investmentInterests": [
+        "Enterprise Software",
+        "AI/ML",
+        "Cybersecurity"
+      ],
+      "investmentStage": [
+        "Series A",
+        "Series B"
+      ],
+      "portfolioCompanies": [
+        "SecureAI",
+        "EnterpriseFlow",
+        "DataGuard"
+      ],
+      "totalInvestments": 15,
+      "minimumInvestment": "$1M",
+      "maximumInvestment": "$5M",
+      "location": "Boston, MA",
+      "isOnline": true,
+      "createdAt": "2019-08-25T14:45:00Z",
+      "password": "$2a$10$mVOUrjY4OWSwPT.iK0lMA.Vkk0spebcOmCCnDlDkWi4zwNekJUnOe",
+      "investmentStats": {
+        "successfulExits": 6,
+        "avgROI": "4.1x",
+        "activeInvestments": 9
+      },
+      "investmentFocus": [
+        {
+          "sector": "Enterprise Software",
+          "percentage": 80
+        },
+        {
+          "sector": "AI/ML",
+          "percentage": 65
+        },
+        {
+          "sector": "Cybersecurity",
+          "percentage": 55
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "name": "Abdullah ",
+      "email": "abdullahtariq@gmail.com",
+      "password": "$2a$10$MfgI8BOjMK19i.LJtuXPpuIAzPLRoHt3CeCoEYuo2Kph7Hcwv96GC",
+      "role": "investor",
+      "avatarUrl": "/uploads/1768457030926-134083482894570470.jpg",
+      "bio": "",
+      "isOnline": true,
+      "createdAt": "2026-01-15T04:57:44.621Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "m1",
+      "senderId": "e1",
+      "receiverId": "i1",
+      "content": "Thanks for connecting.",
+      "timestamp": "2023-08-15T10:15:00Z",
+      "isRead": true
+    },
+    {
+      "id": "m2",
+      "senderId": "e4",
+      "receiverId": "i1",
+      "content": "asslam-u-alaikum",
+      "timestamp": "2026-01-14T14:46:11.959Z",
+      "isRead": false
+    },
+    {
+      "id": "m3",
+      "senderId": "e4",
+      "receiverId": "i1",
+      "content": "hey what's up bro ",
+      "timestamp": "2026-01-14T14:46:33.952Z",
+      "isRead": false
+    },
+    {
+      "id": "m4",
+      "senderId": "e1",
+      "receiverId": "i1",
+      "content": "Hello from Sarah",
+      "timestamp": "2026-01-14T18:40:54.675Z",
+      "isRead": false
+    },
+    {
+      "id": "m5",
+      "senderId": "i7",
+      "receiverId": "e4",
+      "content": "asslam -u- alaikum",
+      "timestamp": "2026-01-15T05:58:33.231Z",
+      "isRead": false
+    }
+  ],
+  "collaborationRequests": [
+    {
+      "id": "req1",
+      "investorId": "i1",
+      "entrepreneurId": "e1",
+      "message": "I'd like to explore potential investment in TechWave AI.",
+      "status": "cancelled",
+      "createdAt": "2023-08-10T15:30:00Z"
+    },
+    {
+      "id": "req2",
+      "investorId": "i7",
+      "entrepreneurId": "e4",
+      "message": "I'm interested in learning more about Et illo non incididu and would like to explore potential investment opportunities.",
+      "status": "cancelled",
+      "createdAt": "2026-01-15T06:28:27.014Z"
+    },
+    {
+      "id": "req3",
+      "investorId": "i7",
+      "entrepreneurId": "e4",
+      "message": "I'm interested in learning more about Et illo non incididu and would like to explore potential investment opportunities.",
+      "status": "accepted",
+      "createdAt": "2026-01-15T06:28:58.065Z"
+    },
+    {
+      "id": "req4",
+      "investorId": "i1",
+      "entrepreneurId": "e4",
+      "message": "I'm interested in learning more about Et illo non incididu and would like to explore potential investment opportunities.",
+      "status": "rejected",
+      "createdAt": "2026-01-15T09:01:25.610Z"
+    },
+    {
+      "id": "req5",
+      "investorId": "i1",
+      "entrepreneurId": "e4",
+      "message": "I'm interested in learning more about Et illo non incididu and would like to explore potential investment opportunities.",
+      "status": "accepted",
+      "createdAt": "2026-01-15T09:03:05.844Z",
+      "teamId": "team1"
+    },
+    {
+      "id": "req6",
+      "investorId": "i7",
+      "entrepreneurId": "e4",
+      "message": "I'm interested in learning more about Et illo non incididu and would like to explore potential investment opportunities.",
+      "status": "pending",
+      "createdAt": "2026-01-15T09:09:47.654Z"
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc1",
+      "name": "Sample Document.pdf",
+      "type": "PDF",
+      "size": "1 KB",
+      "lastModified": "2026-01-01T00:00:00.000Z",
+      "shared": false,
+      "url": "/uploads/sample.pdf",
+      "ownerId": "e1",
+      "deleted": false
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n1",
+      "userId": "e1",
+      "type": "message",
+      "title": "New message from Michael",
+      "content": "Michael sent you a message",
+      "read": false,
+      "createdAt": 1768413306434
+    },
+    {
+      "id": "n2",
+      "userId": "e1",
+      "type": "collaboration",
+      "title": "New collaboration request",
+      "content": "Michael wants to invest in TechWave AI.",
+      "read": false,
+      "createdAt": 1768410006434
+    },
+    {
+      "id": "n3",
+      "userId": "i1",
+      "type": "message",
+      "title": "New message from Sarah",
+      "content": "Sarah replied to your message",
+      "read": false,
+      "createdAt": 1768327206434
+    },
+    {
+      "id": "n4",
+      "userId": "i1",
+      "type": "message",
+      "title": "New message from Sarah Johnson",
+      "content": "Hello from Sarah",
+      "read": false,
+      "createdAt": 1768416054680
+    },
+    {
+      "id": "n5",
+      "userId": "e4",
+      "type": "collaboration",
+      "title": "New collaboration request from Abdullah ",
+      "content": "I'm interested in learning more about Et illo non incididu and would like to explore potential investment opportunities.",
+      "read": true,
+      "createdAt": 1768458507047
+    },
+    {
+      "id": "n6",
+      "userId": "e4",
+      "type": "collaboration",
+      "title": "New collaboration request from Abdullah ",
+      "content": "I'm interested in learning more about Et illo non incididu and would like to explore potential investment opportunities.",
+      "read": true,
+      "createdAt": 1768458538077
+    },
+    {
+      "id": "n7",
+      "userId": "e4",
+      "type": "collaboration",
+      "title": "New collaboration request from Michael Rodriguez",
+      "content": "I'm interested in learning more about Et illo non incididu and would like to explore potential investment opportunities.",
+      "read": true,
+      "createdAt": 1768467685615
+    },
+    {
+      "id": "n8",
+      "userId": "e4",
+      "type": "collaboration",
+      "title": "New collaboration request from Michael Rodriguez",
+      "content": "I'm interested in learning more about Et illo non incididu and would like to explore potential investment opportunities.",
+      "read": true,
+      "createdAt": 1768467785848
+    },
+    {
+      "id": "n9",
+      "userId": "e4",
+      "type": "collaboration",
+      "title": "Collaboration Request Accepted!",
+      "content": "Your collaboration request with Michael Rodriguez has been accepted. A team has been formed.",
+      "read": true,
+      "createdAt": 1768467806107
+    },
+    {
+      "id": "n11",
+      "userId": "i1",
+      "type": "collaboration",
+      "title": "Collaboration Request Accepted!",
+      "content": "Your collaboration request with Abdullah Tariq (Et illo non incididu) has been accepted. A team has been formed.",
+      "read": false,
+      "createdAt": 1768467806107
+    },
+    {
+      "id": "n11",
+      "userId": "e4",
+      "type": "collaboration",
+      "title": "New collaboration request from Abdullah ",
+      "content": "I'm interested in learning more about Et illo non incididu and would like to explore potential investment opportunities.",
+      "read": false,
+      "createdAt": 1768468187658
+    }
+  ],
+  "teams": [
+    {
+      "id": "team1",
+      "name": "Et illo non incididu x Michael Rodriguez",
+      "entrepreneurId": "e4",
+      "investorId": "i1",
+      "status": "active",
+      "createdAt": "2026-01-15T09:03:26.106Z",
+      "collaborationRequestId": "req5"
+    }
+  ]
+}
